@@ -1,3 +1,7 @@
+# Wavefront Coding
+# Copyright (C) 2026 Mykola Melnyk
+
+
 from pathlib import Path
 
 import cv2
